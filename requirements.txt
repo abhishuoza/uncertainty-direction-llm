@@ -1,0 +1,7 @@
+# Core dependencies for Uncertainty Direction Project
+torch>=2.0.0
+transformer-lens>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+jaxtyping>=0.2.0
+tqdm>=4.65.0
